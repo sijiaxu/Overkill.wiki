@@ -1,4 +1,4 @@
-Overkill is a Zerg AI mainly using FSM with scalable architecture. 
+Overkill is a starcraft Zerg AI mainly using FSM with scalable architecture. 
 
 Now it has three Zerg tactics: zergling harass, mutalisk harass, mutalisk-hydralisk attack and also can execute two different tactics at the same time.
 
