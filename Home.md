@@ -4,3 +4,6 @@
 
  
 ###Reinforcement learning
+##model
+##feature
+##learning method
