@@ -3,7 +3,7 @@
 * opening strategy selection. Using UCB1 to select the best opening strategy at the the beginning of the game according to the previous match result against this opponent.
 
  
-###Reinforcement learning
-##model
-##feature
-##learning method
+##Reinforcement learning
+###model
+###feature
+###learning method
