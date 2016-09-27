@@ -14,9 +14,9 @@ the exploration rate is increasing up to 0.9 during training time, and set to 0.
 
 
 ###feature
-all feature is binary, because binary feature has several advantages:
+**all feature is binary**, binary feature has several advantages in linear model:
 * no need to normalization
-* discretize continuous feature to several binary features is equal to increase the original feature space dimension, which may help the linear model to fit better(erase some non-linear in the origin data space).
+* **discretize continuous feature to several binary features is equal to increase the original feature space dimension, which may help the linear model to fit better**(erase some non-linear in the origin data space).
 * converge faster
 
 there are three types of feature:
@@ -29,8 +29,8 @@ instance's feature space is sparse. the total distinct feature number is about 4
 
 ###learning method
 model's learning method is SGD, but has several modification:
-* using experience pool to store the latest 3000 instance and randomly sample the instance from the pool to do the SGD. detail thinking/benifit and hyper-parameter setting can find in this paper [Human-level control through deep reinforcement learning](https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf)
-* using per-coordinate learning rates for each feature. this is similar to the idea in FTRL-Proximal, the main consideration here is it's not a good solution that we decrease learning rate for all features even most of the features not appear in current SGD round.
+* **using experience pool to store the latest 3000 instance and randomly sample the instance from the pool to do the SGD**. detail thinking/benifit and hyper-parameter setting can find in this paper [Human-level control through deep reinforcement learning](https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf)
+* **using per-coordinate learning rates for each feature.** this is similar to the idea in FTRL-Proximal, the main consideration here is it's not a good solution that we decrease learning rate for all features even most of the features not appear in current SGD round.
 
 
 ###some experiment result
