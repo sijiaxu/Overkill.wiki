@@ -14,7 +14,7 @@ the exploration rate is increasing up to 0.9 during training time, and set to 0.
 
 
 ##feature
-* all feature is binary, binary feature has several advantages in linear model:
+all feature is binary, binary feature has several advantages in linear model:
 * no need to normalization
 * **discretize continuous feature to several binary features is equal to increase the original feature space dimension, which may help the linear model to fit better**(erase some non-linear in the origin data space).
 * converge faster
