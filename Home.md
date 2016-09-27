@@ -28,5 +28,7 @@ instance's feature space is sparse. the total distinct feature number is about 4
 
 
 ###learning method
+ [Human-level control through deep reinforcement learning](https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf)
+
 ###some experiment result
 ###remain problems
