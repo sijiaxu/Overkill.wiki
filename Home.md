@@ -5,7 +5,7 @@
  
 #Reinforcement learning
 code is in `StrategyManager.cpp`.
-###model
+##model
 the RL model is just doing Q-value prediction with function approximation using linear model. after the opening stage in each match Overkill use RL model to get the highest Q-value action as the next building unit if current production queue is empty(the minimal model function call interval is 10 seconds) and save the feature value in each model function call as instance. 
 
 after match end Overkill **using the match result as the backup value with a discount rate** for each instance and do several times of SGD to get better model. I also have try using the one-step Q-value prediction as the backup value for each instance, but the result is worse. 
@@ -13,7 +13,7 @@ after match end Overkill **using the match result as the backup value with a dis
 the exploration rate is increasing up to 0.9 during training time, and set to 0.9 at official match.
 
 
-###feature
+##feature
 **all feature is binary**, binary feature has several advantages in linear model:
 * no need to normalization
 * **discretize continuous feature to several binary features is equal to increase the original feature space dimension, which may help the linear model to fit better**(erase some non-linear in the origin data space).
@@ -27,16 +27,16 @@ there are three types of feature:
 instance's feature space is sparse. the total distinct feature number is about 4000 and each instance has roughly 100 features.
 
 
-###learning method
+##learning method
 model's learning method is SGD, but has several modification:
 * **using experience pool to store the latest 3000 instance and randomly sample the instance from the pool to do the SGD**. detail thinking/benifit and hyper-parameter setting can find in this paper [Human-level control through deep reinforcement learning](https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf)
 * **using per-coordinate learning rates for each feature.** this is similar to the idea in FTRL-Proximal, the main consideration here is it's not a good solution that we decrease learning rate for all features even most of the features not appear in current SGD round.
 
 
-###some experiment result
+##some experiment result
 
 
-###remain problems
+##remain problems
 the main problem remain is the model's converge is sometimes unstable. e.g., the model is converging smoothly at the first 200 match, but then diverge for the next 100 match.
 
 decreasing the hyper-parameter of learning rate can alleviate this problem but still exist. 
