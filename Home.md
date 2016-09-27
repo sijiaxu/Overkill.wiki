@@ -33,7 +33,7 @@ model's learning method is SGD, but has several modification:
 * **using per-coordinate learning rates for each feature.** this is similar to the idea in FTRL-Proximal, the main consideration here is it's not a good solution that we decrease learning rate for all features even most of the features not appear in current SGD round.
 
 
-##some experiment result
+##experiment result
 
 
 ##remain problems
