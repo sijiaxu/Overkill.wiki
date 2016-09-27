@@ -10,9 +10,21 @@ the RL model is just doing Q-value prediction with function approximation using 
 
 after match end Overkill **using the match result as the backup value with a discount rate** for each instance and do several times of SGD to get better model. I also have try using the one-step Q-value prediction as the backup value for each instance, but the result is worse. 
 
-the exploration rate is increasing up to 90 during training time, and set to 90 at official match.
+the exploration rate is increasing up to 0.9 during training time, and set to 0.9 at official match.
+
 
 ###feature
+all feature is binary, because binary feature has several advantages:
+* no need to normalization
+* discretize continuous feature to several binary features is equal to increase the original feature space dimension, which may help the linear model to fit better(erase some non-linear in the data space).
+* converge faster
+
+there are three types of feature:
+* state feature including all current game status info: unit, economy, tech..
+* state combined feature: our battle unit combine enemy battle unit
+* state action combined feature: action combine state combined feature, action combine some tech feature
+
+
 ###learning method
 ###some experiment result
 ###remain problems
