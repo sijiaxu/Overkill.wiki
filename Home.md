@@ -24,6 +24,8 @@ there are three types of feature:
 * state combined feature: our battle unit combine enemy battle unit
 * state action combined feature: action combine state combined feature, action combine some tech feature
 
+instance's feature space is sparse. the total distinct feature number is about 4000 and each instance has roughly 100 features.
+
 
 ###learning method
 ###some experiment result
