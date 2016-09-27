@@ -37,7 +37,9 @@ model's learning method is SGD, but has several modification:
 
 
 ###remain problems
-the main problem remain is the model's converge is sometimes unstable. for example, the model is converging smoothly at the first 200 match, but then diverge for the next 100 match.
+the main problem remain is the model's converge is sometimes unstable. e.g., the model is converging smoothly at the first 200 match, but then diverge for the next 100 match.
+
 decreasing the hyper-parameter of learning rate can alleviate this problem but still exist. 
 
+it may be caused by some randomness during the game, e.g. the same battle unit at different map position or using different tactics may yield the different battle result.
 
