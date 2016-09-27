@@ -16,7 +16,7 @@ the exploration rate is increasing up to 0.9 during training time, and set to 0.
 ###feature
 all feature is binary, because binary feature has several advantages:
 * no need to normalization
-* discretize continuous feature to several binary features is equal to increase the original feature space dimension, which may help the linear model to fit better(erase some non-linear in the data space).
+* discretize continuous feature to several binary features is equal to increase the original feature space dimension, which may help the linear model to fit better(erase some non-linear in the origin data space).
 * converge faster
 
 there are three types of feature:
@@ -28,7 +28,10 @@ instance's feature space is sparse. the total distinct feature number is about 4
 
 
 ###learning method
+
  [Human-level control through deep reinforcement learning](https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf)
+
+
 
 ###some experiment result
 ###remain problems
