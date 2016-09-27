@@ -4,7 +4,7 @@
 
  
 ##Reinforcement learning
-code is in StrategyManager.cpp
+code is in `StrategyManager.cpp`
 ###model
 the RL model is just doing Q-value prediction with function approximation using linear model. after the opening stage in each match Overkill use RL model to get the highest Q-value action if current production queue is empty(the minimal check interval is 10 seconds) and save the feature value as instance. 
 
