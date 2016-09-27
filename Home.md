@@ -4,7 +4,7 @@
 
  
 ##Reinforcement learning
-code is in `StrategyManager.cpp`
+code is in `StrategyManager.cpp`.
 ###model
 the RL model is just doing Q-value prediction with function approximation using linear model. after the opening stage in each match Overkill use RL model to get the highest Q-value action as the next building unit if current production queue is empty(the minimal model function call interval is 10 seconds) and save the feature value in each model function call as instance. 
 
@@ -34,4 +34,10 @@ model's learning method is SGD, but has several modification:
 
 
 ###some experiment result
+
+
 ###remain problems
+the main problem remain is the model's converge is sometimes unstable. for example, the model is converging smoothly at the first 200 match, but then diverge for the next 100 match.
+decreasing the hyper-parameter of learning rate can alleviate this problem but still exist. 
+
+
