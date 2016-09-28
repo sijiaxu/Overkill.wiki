@@ -34,7 +34,7 @@ the total distinct feature number is about 4000 and each instance has roughly 10
 
 
 ##learning method
-model's learning method is SGD, but has several modification:
+model's learning method is SGD, mini-batch size is 10, but has several modification:
 * **using experience pool to store the latest 3000 instance and randomly sample the instance from the pool to do the SGD**. detail thinking/benifit and hyper-parameter setting can find in this paper [Human-level control through deep reinforcement learning](https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf)
 * **using per-coordinate learning rates for each feature.** this is similar to the idea in FTRL-Proximal, the main consideration here is it's not a good solution that we decrease learning rate for all features because most of the features do not appear in current SGD round.
 
