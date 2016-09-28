@@ -59,6 +59,7 @@ the average Q-value is calculated for every 500 instance
 
 ![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/avg_Q-value.png)
 
+according to these statistics, it seems that the RL mode is converging.
 
 
 ##remain problems
