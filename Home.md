@@ -34,6 +34,12 @@ model's learning method is SGD, but has several modification:
 
 
 ##experiment result
+below is some statistics against IceBot(2015 AIIDE version) over 600 matches in 10 maps(2015 AIIDE competition map) during training phrase.
+
+the exploration rate is set to 0.5 at first, improve 0.1 for every 50 match and stop at 0.9 eventually.
+
+
+the win rate is calculate for every 50 matches.
 ![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win_rate.png)
 
 
