@@ -4,7 +4,10 @@
 
 
 #Reinforcement learning
-the main reason/thinking here to use RL to predict the unit is, the most appropriate unit to build under a specific status is fixed, despite the randomness of bot micromanagement and army tactic/position. So this model can be explored by reinforcement learning.
+the main reason/thinking here to use RL to predict the unit is, the most appropriate unit to build under a specific status is fixed, despite the randomness of bot micromanagement and army tactic/position. 
+
+So this model can be explored by reinforcement learning.
+
 RL code is mianly in `StrategyManager.cpp`.
 
 
