@@ -2,9 +2,12 @@
 * building unit selection. Using reinforcement learning model to choose the most appropriate unit to build(currently only three types of unit to choose: zerglings,mutalisk,hydralisk) according to a series of current game status, and saving the match info to continually improve the RL model itself.
 * opening strategy selection. Using UCB1 to select the best opening strategy at the the beginning of the game according to the previous match result against this opponent.
 
- 
+
 #Reinforcement learning
+the main reason/thinking here to use RL to predict the unit is, the most appropriate unit to build under a specific status is fixed, despite the randomness of bot micromanagement and army tactic/position. So this model can be explored by reinforcement learning.
 RL code is mianly in `StrategyManager.cpp`.
+
+
 ##model
 the RL model is just doing Q-value prediction with function approximation using linear model. after the opening stage in each match Overkill use RL model to get the highest Q-value action as the next building unit if current production queue is empty(the minimal model function call interval is 10 seconds) and save the feature value in each model function call as instance. 
 
@@ -56,7 +59,7 @@ the average Q-value is calculated for every 500 instance
 
 
 ##remain problems
-the main problem remain is the model's converge is sometimes unstable. e.g., the model is converging smoothly at the first 200 match, but then diverge for the next 100 match.
+**the main problem remain is the model's converge is sometimes unstable**. e.g., the model is converging smoothly at the first 200 match, but then diverge for the next 50-100 match.
 
 decreasing the hyper-parameter of learning rate can alleviate this problem but still exist. 
 
