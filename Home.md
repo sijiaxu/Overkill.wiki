@@ -30,7 +30,7 @@ instance's feature space is sparse. the total distinct feature number is about 4
 ##learning method
 model's learning method is SGD, but has several modification:
 * **using experience pool to store the latest 3000 instance and randomly sample the instance from the pool to do the SGD**. detail thinking/benifit and hyper-parameter setting can find in this paper [Human-level control through deep reinforcement learning](https://storage.googleapis.com/deepmind-media/dqn/DQNNaturePaper.pdf)
-* **using per-coordinate learning rates for each feature.** this is similar to the idea in FTRL-Proximal, the main consideration here is it's not a good solution that we decrease learning rate for all features even most of the features not appear in current SGD round.
+* **using per-coordinate learning rates for each feature.** this is similar to the idea in FTRL-Proximal, the main consideration here is it's not a good solution that we decrease learning rate for all features because most of the features not appear in current SGD round.
 
 
 ##experiment result
@@ -54,10 +54,11 @@ the average Q-value is calculated for every 500 instance
 ![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/avg_Q-value.png)
 
 
+
 ##remain problems
 the main problem remain is the model's converge is sometimes unstable. e.g., the model is converging smoothly at the first 200 match, but then diverge for the next 100 match.
 
 decreasing the hyper-parameter of learning rate can alleviate this problem but still exist. 
 
-it may be caused by some randomness during the game, e.g. the same battle unit at different map position or using different tactics may yield the different battle result.
+it may caused by some randomness during the game, e.g. the same battle unit at different map position or using different tactics may yield the different battle result and some programming bugs..
 
