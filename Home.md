@@ -38,10 +38,20 @@ below is some statistics against IceBot(2015 AIIDE version) over 600 matches in 
 
 the exploration rate is set to 0.5 at first, improve 0.1 for every 50 match and stop at 0.9 eventually.
 
-the win rate is calculate for every 50 matches.
 
+the win rate is calculated for every 50 matches.
 
 ![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win_rate.png)
+
+
+the average loss is calculated for every 500 round SGD
+
+![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/avg_loss.png)
+
+
+the average Q-value is calculated for every 500 instance
+
+![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/avg_Q-value.png)
 
 
 ##remain problems
