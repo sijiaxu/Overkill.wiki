@@ -34,6 +34,7 @@ model's learning method is SGD, but has several modification:
 
 
 ##experiment result
+![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win_rate.png)
 
 
 ##remain problems
