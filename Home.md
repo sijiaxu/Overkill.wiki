@@ -8,7 +8,7 @@ the main thinking here to use RL to predict the unit is, the most proper unit to
 
 So this model can be explored by reinforcement learning.
 
-RL code is mianly in `StrategyManager.cpp`.
+RL code is mainly in `StrategyManager.cpp`.
 
 
 ##model
