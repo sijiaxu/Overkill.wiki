@@ -1,6 +1,13 @@
  Overkill currently contain two main AI system:
-* building unit selection. Using reinforcement learning model to choose the most proper unit to build(currently only three types of unit to choose: zerglings,mutalisk,hydralisk) according to current game status, and saving the match info to continually improve the RL model itself.
-* opening strategy selection. Using UCB1 to select the best opening strategy at the the beginning of the game according to the previous match result against this opponent.
+* Macro-action selection. Using reinforcement learning to choose the next macro-action in the game. macro-action include almost all the building-related actions and attack commands:
+    * build battle-unit(zergling, hydralisk, mutalisk, lurker, scourge, ultralisk).
+    * build tech-building.
+    * expand base.
+    * trigger attack command(all-in attack, mutalisk attack)
+    * build defend buildings.
+    * research some key upgrade.
+
+* opening strategy selection. Using UCB1 to select the best opening strategy at the the beginning of the game according to the previous match result.
 
 
 # Reinforcement learning
