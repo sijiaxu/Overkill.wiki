@@ -35,7 +35,7 @@ besides, below is some thinking and compare against other RL methods along the w
 
  
   
-## experiment result
+## experiment
 
 
 ## remain problems
