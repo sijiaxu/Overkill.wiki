@@ -14,7 +14,7 @@
 due to the lack of computer resource(I only have one computer to train model), lack of the training framework(can do compete with different bots) and the various/unexpected strategy used by different bots, the main goal of this year's RL model is to quickly adaptive to each opponent's strategy and gain wining rate improvement in relative short time. 
 
 ## model
-
+current model use [DDQN](https://arxiv.org/pdf/1509.06461.pdf) and [prioritized experience replay](https://arxiv.org/pdf/1511.05952.pdf) with self-implemented neural network and sum tree.
 
 
 the RL model does Q-value prediction with function approximation using linear model. after the opening stage in each match if current production queue is empty(the minimal model function call interval is 10 seconds) Overkill use RL model to get the highest Q-value action as the next building unit type and save the feature value in each model function call as instance. 
