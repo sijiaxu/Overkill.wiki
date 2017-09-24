@@ -16,9 +16,9 @@ due to the lack of computer resource(I only have one computer to train model), l
 ## model
 current RL model use [DDQN](https://arxiv.org/pdf/1509.06461.pdf) and [prioritized experience replay](https://arxiv.org/pdf/1511.05952.pdf) with self-implemented neural network and sum tree.
 some consideration and compare against other RL methods:
-    # policy-based methods:
-        # stochastic policy gradient(MC with reinforce and with experience pool). I firstly implement this method, although doing well against computer AI, but it can not beat the real bot. the main reason here maybe SPG is a on-policy method, but using experience pool require a off-policy method, so doing things this way is not theoretically correct. besides, the variance caused by MC backup is still very large, although introducing baseline to reduce that.
-        # A3C. properly the most suitable method, multiple SPG+TD(n), both avoiding the use of experience pool to get good usage of recent samples and using the TD(n) to get a good balance between bias and variance. but A3C need multiple environments while
+    * policy-based methods:
+        * stochastic policy gradient(MC with reinforce and with experience pool). I firstly implement this method, although doing well against computer AI, but it can not beat the real bot. the main reason here maybe SPG is a on-policy method, but using experience pool require a off-policy method, so doing things this way is not theoretically correct. besides, the variance caused by MC backup is still very large, although introducing baseline to reduce that.
+        * A3C. properly the most suitable method, multiple SPG+TD(n), both avoiding the use of experience pool to get good usage of recent samples and using the TD(n) to get a good balance between bias and variance. but A3C need multiple environments while I don't have enough resource, so currently can not use that.
 
  
   
