@@ -1,4 +1,4 @@
- Overkill currently contain two main AI system:
+ Overkill currently contain two AI system:
 * Macro-action selection. Using reinforcement learning to choose the next macro-action in the game. macro-action include almost all the building-related actions and attack commands:
     * build battle-unit(zergling, hydralisk, mutalisk, lurker, scourge, ultralisk).
     * build tech-building.
