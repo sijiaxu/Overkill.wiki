@@ -19,6 +19,7 @@ current RL model use [DDQN](https://arxiv.org/pdf/1509.06461.pdf) and [prioritiz
 * RMSprop.
 * experience pool size.
 * hyper-parameter of regulation.
+* gradient clipping.
 * early stop.(still need to find a good implementation)
 
 
