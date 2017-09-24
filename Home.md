@@ -1,5 +1,5 @@
  Overkill currently contain two AI systems:
-* Macro-action selection. Using reinforcement learning to choose the next macro-action in the game. macro-action include almost all the building-related actions and attack commands:
+* Macro-action selection. Using reinforcement learning to choose the next macro-action in the game. macro-action include almost all the building-related actions and attack commands(roughly total 25 actions):
     * build battle-unit(zergling, hydralisk, mutalisk, lurker, scourge, ultralisk).
     * build tech-building.
     * expand base.
@@ -19,6 +19,11 @@ some consideration and compare against other RL methods:
 * policy-based methods:
     * stochastic policy gradient(MC with reinforce and with experience pool). I firstly implement this method, although doing well against computer AI, but it can not beat the real bot. the main reason here maybe SPG is a on-policy method, but using experience pool require a off-policy method, so doing things this way is not theoretically correct. besides, the variance caused by MC backup is still very large, although introducing baseline to reduce that.
     * A3C. properly the most suitable method, multiple SPG+TD(n), both avoiding the use of experience pool to get good usage of recent samples and using the TD(n) to get a good balance between bias and variance. but A3C need multiple environments while I don't have enough resource, so currently can not use that.
+    * DDPG. maybe can do well than SPG, but I can't figure out how to do the mapping from actor-network's discrete output(n unit) to Q-network's input(one unit) while still keep the back-propagation working. any advice here is appreciated.
+* value-based methods:
+    * 
+
+
 
  
   
