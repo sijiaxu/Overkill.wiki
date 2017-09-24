@@ -1,4 +1,4 @@
- Overkill currently contain two AI system:
+ Overkill currently contain two AI systems:
 * Macro-action selection. Using reinforcement learning to choose the next macro-action in the game. macro-action include almost all the building-related actions and attack commands:
     * build battle-unit(zergling, hydralisk, mutalisk, lurker, scourge, ultralisk).
     * build tech-building.
@@ -11,14 +11,12 @@
 
 
 # Reinforcement learning
-the main thinking here to use RL to predict the unit is, the most proper unit to build under a specific status is fixed, despite the randomness of bot micromanagement and army tactic/position. 
-
-So this model can be explored by reinforcement learning.
-
-RL code is mainly in `StrategyManager.cpp`.
-
+due to the lack of computer resource(I only have one computer to train model), lack of the training framework(can do compete with different bots) and the various/unexpected strategy used by different bots, the main goal of this year's RL model is to quickly adaptive to each opponent's strategy and gain wining rate improvement in relative short time. 
 
 ## model
+
+
+
 the RL model does Q-value prediction with function approximation using linear model. after the opening stage in each match if current production queue is empty(the minimal model function call interval is 10 seconds) Overkill use RL model to get the highest Q-value action as the next building unit type and save the feature value in each model function call as instance. 
 
 after match end Overkill **using the match result as the backup value with a discount rate** for each instance and do several rounds of SGD to get better model. I have tried using the one-step Q-value prediction as the backup value for each instance, but the result was worse. 
