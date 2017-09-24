@@ -14,14 +14,14 @@
 due to the lack of computer resource(I only have one computer to train model), lack of the training framework(can do compete with different bots) and the various/unexpected strategy used by different bots, the main goal of this year's RL model is to quickly adaptive to each opponent's strategy and gain wining rate improvement in relative short time. 
 
 ## model
-current model use [DDQN](https://arxiv.org/pdf/1509.06461.pdf) and [prioritized experience replay](https://arxiv.org/pdf/1511.05952.pdf) with self-implemented neural network and sum tree.
+current RL model use [DDQN](https://arxiv.org/pdf/1509.06461.pdf) and [prioritized experience replay](https://arxiv.org/pdf/1511.05952.pdf) with self-implemented neural network and sum tree.
+some consideration and compare against other RL methods:
+    # policy-based methods:
+        # stochastic policy gradient(MC with reinforce and with experience pool). I firstly implement this method, although doing well against computer AI, but it can not beat the real bot. the main reason here maybe SPG is a on-policy method, but using experience pool require a off-policy method, so doing things this way is not theoretically correct. besides, the variance caused by MC backup is still very large, although introducing baseline to reduce that.
+        # A3C. properly the most suitable method, multiple SPG+TD(n), both avoiding the use of experience pool to get good usage of recent samples and using the TD(n) to get a good balance between bias and variance. but A3C need multiple environments while
 
-
-the RL model does Q-value prediction with function approximation using linear model. after the opening stage in each match if current production queue is empty(the minimal model function call interval is 10 seconds) Overkill use RL model to get the highest Q-value action as the next building unit type and save the feature value in each model function call as instance. 
-
-after match end Overkill **using the match result as the backup value with a discount rate** for each instance and do several rounds of SGD to get better model. I have tried using the one-step Q-value prediction as the backup value for each instance, but the result was worse. 
-
-the exploration rate is increasing up to 0.9 during training phrase, and set to 0.9 at official match.
+ 
+  
 
 
 ## feature
