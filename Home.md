@@ -42,4 +42,4 @@ besides, below is some thinking and compare against other RL methods along the w
 * it is still very hard to find a long and precise Macro-action. for example, when play against Ximp with the ten-hatchery-opening, the only way to win is to produce mutalisk as soon as possiable, the time left for other mistaken actions is very limited. but the Macro-action from ten-hatchery-opening to the attack command of mutalisk is very long(about 5 minutes' play) and the bot is hard to get the reward.
 * despite of the Macro part, the micro-management part also play a key role in winning the game, but the action space and the complexicty of micro-mangement is more challenging than Macro-action's problems.
 
-any suggestion or advice here is really appreciated. :)
+any suggestion or advice here is really appreciated :)
