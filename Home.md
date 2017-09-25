@@ -14,7 +14,7 @@
 due to the lack of computer resource(I only have one computer to train model), lack of the training framework(can do compete with different bots) and the various/unexpected strategy used by different bots, the main goal of this year's RL model is to quickly adaptive to each opponent's strategy and gain wining rate improvement in relative short time. 
 
 ## model
-current RL model use [DDQN](https://arxiv.org/pdf/1509.06461.pdf) and [prioritized experience replay](https://arxiv.org/pdf/1511.05952.pdf) with self-implemented neural network, data structure and many parameters tuning which include:
+current RL model use [DDQN](https://arxiv.org/pdf/1509.06461.pdf) and [prioritized experience replay](https://arxiv.org/pdf/1511.05952.pdf) with self-implemented neural network and many parameters tuning which include:
 * using TD(n) instead of TD(0) as backup. although it is not theoretically correct to use TD(n) in a off-policy way, but if n is small, the return of TD(n) is roughly reasonable and can get a better biased estimation than TD(0).
 * RMSprop.
 * experience pool size.
