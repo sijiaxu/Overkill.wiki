@@ -11,7 +11,7 @@
 
 
 # Reinforcement learning
-due to the lack of computer resource(I only have one computer to train model), lack of the training framework(can do compete with different bots) and the various/unexpected strategy used by different bots, the main goal of this year's RL model is to quickly adaptive to each opponent's strategy and gain wining rate improvement in relative short time. 
+due to the lack of computer resource(only have one computer to train model), lack of the training framework(can do compete with different bots) and the various/unexpected strategy used by different bots, the main goal of this year's RL model is to quickly adaptive to each opponent's strategy and gain wining rate improvement in relative short time. 
 
 ## model
 current RL model use [DDQN](https://arxiv.org/pdf/1509.06461.pdf) and [prioritized experience replay](https://arxiv.org/pdf/1511.05952.pdf) with self-implemented neural network and many parameters tuning which include:
