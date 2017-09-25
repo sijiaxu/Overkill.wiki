@@ -15,7 +15,7 @@ due to the lack of computer resource(only have one computer to train model), lac
 
 ## model
 current RL model use [DDQN](https://arxiv.org/pdf/1509.06461.pdf) and [prioritized experience replay](https://arxiv.org/pdf/1511.05952.pdf) with self-implemented neural network and many parameters tuning which include:
-* using TD(n) instead of TD(0) as backup. although it is not theoretically correct to use TD(n) in a off-policy way, but if n is small, the return of TD(n) is roughly reasonable and can get a better biased estimation than TD(0).
+* using TD(n) instead of TD(0) as backup. although it is not theoretically correct to use TD(n) in a off-policy way, but if n is small, the return of TD(n) is roughly reasonable and can get a less biased estimation than TD(0).
 * RMSprop.
 * experience pool size.
 * hyper-parameter of regulation.
