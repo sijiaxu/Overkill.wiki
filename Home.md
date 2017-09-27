@@ -35,6 +35,10 @@ besides, below is some thinking and compare against other RL methods:
 
 
 ## experiment
+below is the win rate change against 2015-AIIDE-ualbertabot in 180 matches. 
+all matches use the fixed opening strategy(nine-pool) and in the same map(Python).
+![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win 1.png)
+![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win 2.png)
 
 
 ## problems
