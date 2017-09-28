@@ -33,7 +33,7 @@ besides, below is some thinking and compare against other RL methods:
 
 
 ## experiment
-below is the win rate changing graph against 2015-AIIDE-ualbertabot(Random) in 180 matches. 
+below is the win rate changing graph of Overkill and 2015-AIIDE-ualbertabot(Random) in 180 matches. 
 
 all matches use the fixed opening strategy(nine-pool) and in the same map(Python).
 the explore rate decay linearly from 100% to 10% in the first 50 matches and fix at 10% in the later matches.
