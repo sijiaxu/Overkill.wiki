@@ -45,8 +45,8 @@ it can be seen from the replay that, Overkill learn to build multiple zerg-sunke
 the win rate of latest 30 matches are 100%, so the training do early-stop(note that this criterion may not work universally, the win rate against some opponent can not reach 100%).
 
 ## problems
-* there are lot of ideas/parameters to try, but the training of RL is really time consuming. for example, on my computer I can only complete roughly 300-400 matches a day which just enough to verify one idea's effect. so the overall speed of experiment is very slow.
-* it is still very hard to find a long and precise Macro-action sequence. for example, when play against Ximp with the ten-hatchery-opening, the only way to win is to produce mutalisk as soon as possiable, the time left for other mistaken actions is very limited. but the Macro-action from ten-hatchery-opening to the attack command of mutalisk is very long(about 5 minutes' play) and the bot is hard to get the reward.
+* there are lot of ideas/parameters to try, but the training of RL is really time consuming. for example, on my computer I can only play roughly 300-400 matches a day which just enough to verify one idea's effect. so the overall speed of experiment is very slow.
+* it is still very hard to find a long and precise Macro-action sequence. for example, when play against Ximp with the ten-hatchery-opening, the only way to win is to produce mutalisk as soon as possiable, the time left for other mistaken actions is very limited. but the Macro-action from ten-hatchery-opening to the attack command of mutalisk is very long(about 5 minutes' play) and it is hard for bot to get the reward.
 * despite of the Macro part, the micro-management part also play a key role or even more important part in winning the game, but the action space and the complexicty of micro-mangement is more challenging than Macro-action's problems.
 
 any suggestion or advice here is appreciated :)
