@@ -41,7 +41,6 @@ the explore rate decay linearly from 100% to 10% in the first 50 matches and fix
 it can be seen from the replay that, Overkill learn to build multiple zerg-sunkens to defend ualbertabot's early rush, then upgrade tech to produce lurker and mutalisk to win the game.
 
 ![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win_1.png)
-![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win_5.png)
 
 the win rate of latest 30 matches are 100%, so the training early-stop(note that this criterion may not work universally, the win rate against some opponent can not reach 100%).
 
