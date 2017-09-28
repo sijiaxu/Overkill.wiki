@@ -1,5 +1,5 @@
  Overkill currently contain two AI systems:
-* Macro-action selection. Using reinforcement learning to choose the next macro-action in the game. macro-action include almost all the building-related actions and attack commands(roughly total 25 actions):
+* Macro-action selection. Using reinforcement learning to choose the next macro-action in the game. **macro-action include almost all the building-related actions and attack commands(roughly total 25 actions)**:
     * build battle-unit(zergling, hydralisk, mutalisk, lurker, scourge, ultralisk).
     * build tech-building.
     * expand base.
@@ -11,11 +11,11 @@
 
 
 # Reinforcement learning
-due to the lack of computer resource(only have one computer to train model), lack of the training framework and the various/unexpected strategy used by different bots, the main goal of this year's RL model is to quickly adaptive to each opponent's strategy and improve wining rate in relative short time. 
+due to the lack of computer resource(only have one computer to train model), lack of the training framework and the various/unexpected strategy used by different bots, **the main goal of this year's RL model is to quickly adaptive to each opponent's strategy and improve wining rate in relative short time**. 
 
 ## model
 current RL model use [DDQN](https://arxiv.org/pdf/1509.06461.pdf) and [prioritized experience replay](https://arxiv.org/pdf/1511.05952.pdf) with self-implemented neural network and many tuned parameters which include:
-* using TD(n) instead of TD(0) as backup. although it is not theoretically correct to use TD(n) in a off-policy way, but if n is small, the return of TD(n) is roughly reasonable and can get a less biased estimation than TD(0).
+* **using TD(n) instead of TD(0) as backup**. although it is not theoretically correct to use TD(n) in a off-policy way, but if n is small, the return of TD(n) is roughly reasonable and can get a less biased estimation than TD(0).
 * RMSprop.
 * experience pool size.
 * hyper-parameter of regulation.
@@ -35,7 +35,7 @@ besides, below is some thinking and compare against other RL methods:
 ## experiment
 below is the win rate graph of Overkill against 2015-AIIDE-ualbertabot(Random) in 180 matches. 
 
-all matches use the fixed opening strategy(nine-pool) and in the same map(Python).
+**all matches use the fixed opening strategy(nine-pool) and in the same map(Python)**.
 the explore-rate decay linearly from 100% to 10% in the first 50 matches and fix at 10% in the later matches.
 
 it can be seen from the replay that, Overkill learn to build multiple zerg-sunkens to defend ualbertabot's early rush, then upgrade tech to produce lurker or mutalisk to effectively counter Zealot/Zerg/Marine and do some base expand to get enough resource.
@@ -46,7 +46,7 @@ the win rate of latest 30 matches are 100%, so the training do early-stop(note t
 
 ## problems
 * there are lot of ideas/parameters to try, but the training of RL is really time consuming. for example, on my computer I can only play roughly 300-400 matches a day which just enough to verify one idea's effect. so the overall speed of experiment is very slow.
-* it is still very hard to find a long and precise Macro-action sequence. for example, when play against Ximp with the ten-hatchery-opening, the only way to win is to produce mutalisk as soon as possiable, the time left for other mistaken actions is very limited. but the Macro-action from ten-hatchery-opening to the attack command of mutalisk is very long(about 5 minutes' play) and it is hard for bot to get the reward.
+* **it is still very hard to find a long and precise Macro-action sequence**. for example, when play against Ximp with the ten-hatchery-opening, the only way to win is to produce mutalisk as soon as possiable, the time left for other mistaken actions is very limited. but the Macro-action from ten-hatchery-opening to the attack command of mutalisk is very long(about 5 minutes' play) and it is hard for bot to get the reward.
 * despite of the Macro part, the micro-management part also play a key role or even more important part in winning the game, but the action space and the complexicty of micro-mangement is more challenging than Macro-action's problems.
 
 any suggestion or advice here is appreciated :)
