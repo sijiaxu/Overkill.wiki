@@ -34,8 +34,10 @@ besides, below is some thinking and compare against other RL methods:
 
 ## experiment
 below is the win rate changing graph against 2015-AIIDE-ualbertabot(Random) in 180 matches. 
+
 all matches use the fixed opening strategy(nine-pool) and in the same map(Python).
 the explore rate decay linearly from 100% to 10% in the first 50 matches and fix at 10% in the later matches.
+
 it can be seen from the replay that, Overkill learn to build multiple zerg-sunkens to defend ualbertabot's early rush, then upgrade tech to produce lurker and mutalisk to win the game.
 
 ![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win_1.png)
