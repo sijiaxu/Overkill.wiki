@@ -38,7 +38,7 @@ below is the win rate changing graph against 2015-AIIDE-ualbertabot(Random) in 1
 all matches use the fixed opening strategy(nine-pool) and in the same map(Python).
 the explore rate decay linearly from 100% to 10% in the first 50 matches and fix at 10% in the later matches.
 
-it can be seen from the replay that, Overkill learn to build multiple zerg-sunkens to defend ualbertabot's early rush, then upgrade tech to produce lurker and mutalisk to win the game.
+it can be seen from the replay that, Overkill learn to build multiple zerg-sunkens to defend ualbertabot's early rush, then upgrade tech to produce lurker or mutalisk to effectively counter Zealot/Zerg/Marine and do some base expand to get enough resource.
 
 ![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win_1.png)
 
