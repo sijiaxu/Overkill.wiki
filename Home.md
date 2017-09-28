@@ -35,13 +35,15 @@ besides, below is some thinking and compare against other RL methods:
 
 
 ## experiment
-below is the win rate change against 2015-AIIDE-ualbertabot in 180 matches. 
+below is the win rate change against 2015-AIIDE-ualbertabot(Random) in 180 matches. 
 all matches use the fixed opening strategy(nine-pool) and in the same map(Python).
-
+the explore rate decay linearly from 100% to 10% in the first 50 matches and fix at 10% in the later matches.
+it can be seen from the replay that, Overkill learn to build multiple zerg-sunkens to defend ualbertabot's early rush, then upgrade tech to produce lurker and mutalisk to win the game.
 
 ![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win_1.png)
-![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win_2.png)
+![](https://github.com/sijiaxu/Overkill/blob/master/wiki_image/win_5.png)
 
+the win rate of latest 30 matches are 100%, so the training early-stop(note that this criterion may not work universally, the win rate against some opponent can not reach 100%).
 
 ## problems
 * there are lot of ideas/parameters to try, but the training of RL is really time consuming. for example, on my computer I can only complete roughly 300-400 matches a day which just enough to verify one idea's effect. so the overall speed of experiment is very slow.
